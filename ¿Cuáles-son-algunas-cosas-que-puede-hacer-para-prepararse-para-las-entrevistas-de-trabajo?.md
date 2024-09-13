@@ -1,6 +1,6 @@
 (se lo más completo posible, por ejemplo, si dices, investigar a la empresa explíca como la investigas, o estar tranquilo.... que puedes hacer para tener esa tranquilidad, esta pregunta puedes desarrollar todo lo que quieras porque te ayudará en tu búsqueda de trabajo) 
 
-    1. practicar respuestas a preguntas comunes de entrevistas, como por ejemplo: 
+    1. practicar respuestas a preguntas comunes de entrevistas, como por ejemplo 
 ¿Cómo actuarías frente a un problema, siendo junior? primero intentar investigar/research previamente tú mismo y si no consigues resolverlo llamar o avisar a un senior o superior. Enfocando la respuesta hacia donde nos interese más el tipo de trabajo: gestión, sólo desarrollo, etc
 
     2. investigar a fondo la empresa y entender su cultura, misión y valores.
