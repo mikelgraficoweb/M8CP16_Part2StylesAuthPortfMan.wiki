@@ -1,4 +1,3 @@
-## ¿Cuáles son algunas cosas que puede hacer para prepararse para las entrevistas de trabajo?
 (se lo más completo posible, por ejemplo, si dices, investigar a la empresa explíca como la investigas, o estar tranquilo.... que puedes hacer para tener esa tranquilidad, esta pregunta puedes desarrollar todo lo que quieras porque te ayudará en tu búsqueda de trabajo) 
 
     1. practicar respuestas a preguntas comunes de entrevistas, como por ejemplo: 
